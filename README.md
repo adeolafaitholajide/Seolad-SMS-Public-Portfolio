@@ -11,8 +11,8 @@ A full-stack school management system I designed, built, and deployed for **Seol
 | | |
 |---|---|
 | **Status** | Live in production since September 2026 |
-| **Users** | 370+ parents, 53 teachers, 3 admins, 1 super admin (as of November 2026) |
-| **Target scale** | Full enrollment of over 600 students, complete student and teacher assignments |
+| **Users** | 407 parents, 54 teachers, 4 admins, 1 super admin (as of November 2026) |
+| **Target scale** | Full enrollment of over 650 students, complete student and teacher assignments |
 | **My role** | Sole full-stack developer: development, design, deployment, and maintenance |
 
 ---
